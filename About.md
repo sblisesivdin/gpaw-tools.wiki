@@ -1,6 +1,4 @@
-# About gpaw-tools
-
-## Background
+# Background
 
 gpaw-tools was started to developed by [Prof. Dr. Sefer Bora Lisesivdin](https://avesis.gazi.edu.tr/bora) and [Prof. Dr. Beyza Sarikavak-Lisesivdin](https://avesis.gazi.edu.tr/beyzas) as a solution for performing GPAW DFT simulations with a workflow similar to standard DFT software, and working with a GUI for students. Before 2020, [their research group](https://avesis.gazi.edu.tr/arastirma-grubu/lrg) relied on a commercial DFT software (QuantumATK, formerly ATK) for studying low-dimensional structures. However, licensing issues at their institution prompted a search for a new simulation tool. They chose to transition to an open-source approach using ASE (Atomic Simulation Environment) and GPAW, which offered flexibility through Python integration and a range of modes (plane-wave, real-space grid, and LCAO). Additionally, they incorporated ASAP3 and OpenKIM for interatomic potential-based pre-optimization, closely mirroring the features of their previous workflow.
 
@@ -8,11 +6,11 @@ While ASE and GPAW are powerful, using them directly requires writing Python scr
 
 Thank you for choosing gpaw-tools for your DFT and MD research!
 
-## Licensing
+# Licensing
 
 `gpaw-tools` is an open-source project licensed under the MIT License, allowing for wide distribution and contribution.
 
-## Citation
+# Citation
 
 When using `gpaw-tools` in your research, please cite the following publication:
 
@@ -20,7 +18,7 @@ When using `gpaw-tools` in your research, please cite the following publication:
 
 Additionally, since `gpaw-tools` builds upon other packages like ASE, GPAW, Elastic, ASAP, and Phonopy, please ensure you cite these tools appropriately in your work.
 
-## Community and Contributions
+# Community and Contributions
 
 `gpaw-tools` is under active development, with ongoing improvements and feature additions. Feedback and contributions from the community are highly encouraged. Whether you prefer using the command-line or a GUI, `gpaw-tools` offers a convenient higher-level interface to powerful simulation engines, streamlining computational workflows for material science research.
 
