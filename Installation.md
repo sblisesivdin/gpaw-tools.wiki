@@ -47,7 +47,7 @@ pip install --upgrade ase
 pip install numpy scipy matplotlib
 ```
 
-Step 4: Install GPAW
+# Step 4: Install GPAW
 GPAW is a real-space grid-based electronic structure code. Create a siteconfig.py file:
 
 ```bash
@@ -101,7 +101,7 @@ then
 $ source ~/gpawenv/bin/activate
 ```
 
-Step 6: Install other packages, Phonopy and elastic package
+# Step 6: Install other packages, Phonopy and elastic package
 Phonopy is a package for phonon calculations and elastic package is for elastic calculations
 
 Before, we need to install setuptools_scm seperately. Otherwise it can give an error.
@@ -122,7 +122,7 @@ If you want to use the energy consumption measurement feature, install:
 pip3 install pyrapl pymongo pandas
 ```
 
-Step 7: Download and Set Up gpaw-tools
+# Step 7: Download and Set Up gpaw-tools
 Clone the gpaw-tools repository from GitHub. This is the development version. However, you can find stable releases at [GitHub repo](https://github.com/sblisesivdin/gpaw-tools/releases).
 
 ```bash
@@ -147,7 +147,7 @@ Add the following line at the end of your ~/.bashrc file.
 export PATH=/home/YOURUSERNAME/gpaw-tools:$PATH
 ```
 
-Step 8: Verify the Installation
+# Step 8: Verify the Installation
 To confirm that all components are installed correctly, you can run a test calculation using gpaw-tools. For example, execute the following command to perform a test run:
 
 ```bash
