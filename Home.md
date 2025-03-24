@@ -24,7 +24,7 @@ Key features of `gpaw-tools` include:
 
 This wiki provides comprehensive documentation to help you get the most out of `gpaw-tools`. Explore the following sections to learn more:
 
-- **About:** Detailed information about the purpose, features, and target audience of `gpaw-tools`.
+- **[[About]]:** Detailed information about the purpose, features, and target audience of `gpaw-tools`.
 
 - **Installation:** Step-by-step instructions and requirements for installing `gpaw-tools` on your system.
 
